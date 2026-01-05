@@ -1,0 +1,29 @@
+# Generated attention visualization images
+Attention_Layer*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model cache (optional - uncomment if you don't want to track downloaded models)
+# .cache/
+# models/
+
